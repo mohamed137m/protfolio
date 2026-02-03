@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Reda — Flutter Developer</title>
+  <meta name="description" content="Mohamed Reda — Flutter Developer & Founder of Code Plus. Clean Architecture, performance-first mobile apps." />
+  <meta name="theme-color" content="#0b0d12" />
+
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="bg">
+    <div class="bg__orbs">
+      <span class="orb orb--1"></span>
+      <span class="orb orb--2"></span>
+      <span class="orb orb--3"></span>
+      <span class="orb orb--4"></span>
+    </div>
+    <div class="bg__grid"></div>
+    <div class="bg__noise" aria-hidden="true"></div>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__mark">MR</span>
+        <span class="brand__text">
+          <span class="brand__name">Mohamed Reda</span>
+          <span class="brand__role">Flutter Developer</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#training">Training</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="iconBtn" id="copyEmailBtn" title="Copy Email" aria-label="Copy Email">
+          <i class="fa-regular fa-copy"></i>
+        </button>
+
+        <a class="pillBtn" id="cvBtn" href="#" target="_blank" rel="noreferrer">
+          <i class="fa-regular fa-file-lines"></i>
+          Download CV
+        </a>
+
+        <button class="iconBtn nav__burger" id="burger" aria-label="Open menu" title="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawer__panel glass">
+        <div class="drawer__top">
+          <div class="drawer__title">Menu</div>
+          <button class="iconBtn" id="closeDrawer" aria-label="Close menu">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="drawer__links" id="drawerLinks"></div>
+      </div>
+      <div class="drawer__backdrop" id="drawerBackdrop"></div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero__left">
+        <div class="hero__kicker reveal">
+          <span class="dot"></span>
+          <span id="heroLocation">El-Minya, Egypt</span>
+          <span class="sep">•</span>
+          <span id="heroAvailability">Available for Relocation or Remote Work</span>
+        </div>
+
+        <h1 class="hero__title reveal">
+          <span class="hero__titleLine">Mohamed Reda Mohamed</span>
+          <span class="hero__titleLine hero__stroke">Flutter Developer</span>
+        </h1>
+
+        <p class="hero__subtitle reveal" id="heroHeadline"></p>
+
+        <div class="hero__cta reveal">
+          <a class="btn btn--primary" href="#projects">
+            <i class="fa-solid fa-grid-2"></i>
+            View Projects
+          </a>
+          <a class="btn btn--ghost" href="#contact">
+            <i class="fa-regular fa-paper-plane"></i>
+            Get in Touch
+          </a>
+        </div>
+
+        <div class="hero__quick reveal" id="heroQuick"></div>
+      </div>
+
+      <div class="hero__right reveal">
+        <div class="profile glass tilt" data-tilt>
+          <div class="profile__shine"></div>
+
+          <div class="profile__avatar" id="avatarWrap">
+            <img id="avatarImg" src="" alt="Mohamed Reda" />
+            <div class="avatarFallback" id="avatarFallback">
+              <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+          </div>
+
+          <div class="profile__stats" id="heroStats"></div>
+
+          <div class="profile__links" id="heroLinks"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section container">
+      <div class="section__head reveal">
+        <div class="section__kicker"><span class="dot"></span> Profile</div>
+        <h2>About</h2>
+        <p class="section__sub">Founder mindset + engineering discipline. I ship production apps with clean architecture and measurable performance wins.</p>
+      </div>
+
+      <div class="about glass reveal">
+        <div class="about__text" id="aboutText"></div>
+
+        <aside class="about__aside">
+          <div class="card glass">
+            <div class="card__title">
+              <i class="fa-solid fa-check-double"></i>
+              What you get hiring me
+            </div>
+            <ul class="list" id="aboutBullets"></ul>
+          </div>
+
+          <div class="card glass">
+            <div class="card__title">
+              <i class="fa-solid fa-bolt"></i>
+              Focus Areas
+            </div>
+            <div class="chips" id="aboutChips"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <div class="section__head reveal">
+        <div class="section__kicker"><span class="dot"></span> Toolkit</div>
+        <h2>Technical Skills</h2>
+        <p class="section__sub">Organized the way recruiters scan: core Flutter, architecture, backend integration, tooling, and problem-solving.</p>
+      </div>
+
+      <div class="skillsGrid reveal" id="skillsGrid"></div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="section__head reveal">
+        <div class="section__kicker"><span class="dot"></span> Work</div>
+        <h2>Projects</h2>
+        <p class="section__sub">Selected production apps. Each card is structured for “big company” screening: impact → scope → stack.</p>
+      </div>
+
+      <div class="projectsGrid reveal" id="projectsGrid"></div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <div class="section__head reveal">
+        <div class="section__kicker"><span class="dot"></span> Timeline</div>
+        <h2>Professional Experience</h2>
+        <p class="section__sub">Founder leadership + hands-on Flutter delivery.</p>
+      </div>
+
+      <div class="timeline reveal" id="experienceTimeline"></div>
+    </section>
+
+    <!-- Training -->
+    <section id="training" class="section container">
+      <div class="section__head reveal">
+        <div class="section__kicker"><span class="dot"></span> Learning</div>
+        <h2>Professional Training</h2>
+        <p class="section__sub">Formal training tracks that back the skills with real practice.</p>
+      </div>
+
+      <div class="cardsGrid reveal" id="trainingGrid"></div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section container">
+      <div class="section__head reveal">
+        <div class="section__kicker"><span class="dot"></span> Background</div>
+        <h2>Education</h2>
+        <p class="section__sub">BIS foundation with strong focus on tech, analytics, and business process optimization.</p>
+      </div>
+
+      <div class="cardsGrid reveal" id="educationGrid"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="section__head reveal">
+        <div class="section__kicker"><span class="dot"></span> Contact</div>
+        <h2>Let’s work together</h2>
+        <p class="section__sub">Fastest: email. Or use the form (opens your mail client).</p>
+      </div>
+
+      <div class="contactGrid reveal">
+        <form class="form glass" id="contactForm">
+          <div class="form__row">
+            <div class="field">
+              <label>Name</label>
+              <input id="name" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input id="email" type="email" required placeholder="your@email.com" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Subject</label>
+            <input id="subject" required placeholder="Hiring / Freelance / Collaboration..." />
+          </div>
+
+          <div class="field">
+            <label>Message</label>
+            <textarea id="message" required placeholder="Write a short message..."></textarea>
+          </div>
+
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit">
+              <i class="fa-regular fa-paper-plane"></i>
+              Send
+            </button>
+            <a class="btn btn--ghost" id="directMail" href="#">
+              <i class="fa-regular fa-envelope"></i>
+              Email Direct
+            </a>
+          </div>
+        </form>
+
+        <div class="contactCard glass">
+          <div class="contactCard__row">
+            <div class="contactCard__item">
+              <div class="contactCard__label"><i class="fa-regular fa-envelope"></i> Email</div>
+              <a id="emailLink" href="#">—</a>
+            </div>
+            <div class="contactCard__item">
+              <div class="contactCard__label"><i class="fa-solid fa-phone"></i> Phone</div>
+              <a id="phoneLink" href="#">—</a>
+            </div>
+          </div>
+
+          <div class="contactCard__item">
+            <div class="contactCard__label"><i class="fa-solid fa-location-dot"></i> Location</div>
+            <div class="muted" id="contactLocation"></div>
+          </div>
+
+          <div class="contactCard__item">
+            <div class="contactCard__label"><i class="fa-solid fa-link"></i> Links</div>
+            <div class="social" id="socialLinks"></div>
+          </div>
+
+          <div class="contactCard__note">
+            <i class="fa-solid fa-circle-info"></i>
+            <span id="languages"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="muted" id="footerText"></div>
+      <div class="muted small">Built with frosted glass UI • Smooth motion • ATS-friendly content structure</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
